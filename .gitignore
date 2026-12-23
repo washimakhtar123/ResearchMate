@@ -1,0 +1,63 @@
+# Dependency trees and caches
+node_modules/
+.pnpm-store/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# Private settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+credentials*.json
+service-account*.json
+secrets/
+*.secret
+# Build and testing products
+dist/
+build/
+out/
+coverage/
+.coverage
+playwright-report/
+test-results/
+*.tsbuildinfo
+# Machine-local state
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+# Personal sources, uploads, exports and indexes
+/reference/
+uploads/
+private/
+storage/
+exports/
+renders/
+generated-videos/
+*.mp4
+*.webm
+*.mov
+*.faiss
+*.index
+vector-store/
+vector-indexes/
+*.sqlite*
+*.db
+dump.rdb
+appendonlydir/
+data/db/
+mongo-data/
